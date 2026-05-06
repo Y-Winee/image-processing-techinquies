@@ -1,1 +1,14 @@
-./vscodes
+# IDE settings
+.vscode/
+
+# Python virtual environments
+cv_env/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# macOS system files
+.DS_Store
